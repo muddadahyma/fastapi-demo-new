@@ -1,0 +1,7 @@
+# Database
+*.db
+*.sqlite
+
+# Cache
+__pycache__/
+.pytest_cache/
